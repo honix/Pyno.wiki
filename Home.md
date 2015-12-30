@@ -1,3 +1,4 @@
 Welcome to the Pyno wiki!
 
-[Tutorial: Basics](https://github.com/honix/Pyno/wiki/Tutorial:-Basics)
+Tutorials:
+[Tutorial: Globals and Strores](https://github.com/honix/Pyno/wiki/Tutorial:-Globals-and-Strores)
