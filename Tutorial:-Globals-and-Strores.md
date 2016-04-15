@@ -24,7 +24,7 @@ To store value use: `S['name_of_variable'] = value` _('S' means store, save)_
 
 ![pyno](https://github.com/honix/Pyno/blob/master/screenshots/wiki/save.PNG)
 
-_(This node stores 'save' variable for next iteration)_
+_(This node holds 'save' variable for next iteration)_
 
 ***
 
