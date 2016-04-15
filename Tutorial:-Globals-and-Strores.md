@@ -24,7 +24,7 @@ To store value use: `S['name_of_variable'] = value` _('S' means store, save)_
 
 ![pyno](https://github.com/honix/Pyno/blob/master/screenshots/wiki/save.PNG)
 
-_(Try and except is for initialize variable before reference to it)_
+_(This node stores 'save' variable for next iteration)_
 
 ***
 
@@ -34,8 +34,3 @@ With stores we can create sensors:
 
 _(Returns True if value was changed)_
 
-***
-
-![pyno](https://github.com/honix/Pyno/blob/master/screenshots/wiki/framediff.PNG) 
-
-_(Returns one frame value difference)_
