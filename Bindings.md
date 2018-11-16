@@ -7,7 +7,7 @@ Every node will have at least one ```call``` binding.
 ***
 ## 'call' binding
 
-```call``` function called every frame, node will have same name as this function. If type signature provided, node will represent this.
+```call``` function called every frame, node will take name as this function. If type signature provided, node will represent this.
 
 ***
 ## 'cleanup' binding
