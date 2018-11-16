@@ -1,6 +1,6 @@
 ## Bindings
 
-Nodes are localy closed, but there is some tricks to register your functions.
+Nodes are locally closed, but there is some tricks to register your functions.
 
 Every node will have at least one ```call``` binding.
 
