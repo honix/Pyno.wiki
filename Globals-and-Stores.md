@@ -4,13 +4,13 @@ Every node has a access to _**Global variables**_. If you want to transfer data 
 
 To put value in global scope use: `G['name_of_global_variable'] = value` _('G' means global)_
 
-![pyno](https://github.com/honix/Pyno/blob/master/screenshots/wiki/set.PNG)
+![pyno](https://github.com/honix/Pyno/blob/master/docs/screenshots/wiki/set.PNG)
 
 _(Setter code)_
 
 ***
 
-![pyno](https://github.com/honix/Pyno/blob/master/screenshots/wiki/get.PNG)
+![pyno](https://github.com/honix/Pyno/blob/master/docs/screenshots/wiki/get.PNG)
 
 _(Getter code)_
 
@@ -22,7 +22,7 @@ Every node has they own _**Stores**_. This information stored in your node and t
 
 To store value use: `S['name_of_variable'] = value` _('S' means store, save)_
 
-![pyno](https://github.com/honix/Pyno/blob/master/screenshots/wiki/save.PNG)
+![pyno](https://github.com/honix/Pyno/blob/master/docs/screenshots/wiki/save.PNG)
 
 _(This node holds 'save' variable for next iteration)_
 
@@ -30,7 +30,7 @@ _(This node holds 'save' variable for next iteration)_
 
 With stores we can create sensors:
 
-![pyno](https://github.com/honix/Pyno/blob/master/screenshots/wiki/change.PNG) 
+![pyno](https://github.com/honix/Pyno/blob/master/docs/screenshots/wiki/change.PNG) 
 
 _(Returns True if value was changed)_
 
